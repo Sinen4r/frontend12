@@ -20,11 +20,11 @@ else:
 def get_db_config():
     """Get database configuration from environment variables"""
     return {
-        'host': os.environ.get('POSTGRESQL_SERVICE_HOST', 'localhost'),
+        'host': os.environ.get('POSTGRESQL_SERVICE_HOST', 'postgresql'),
         'port': os.environ.get('POSTGRESQL_SERVICE_PORT', '5432'),
-        'database': os.environ.get('POSTGRESQL_DATABASE', 'feedback_db'),
-        'user': os.environ.get('POSTGRESQL_USER', 'postgres'),
-        'password': os.environ.get('POSTGRESQL_PASSWORD', 'password')
+        'database': os.environ.get('POSTGRESQL_DATABASE', 'sampledb'),
+        'user': os.environ.get('POSTGRESQL_USER', 'userT3L'),
+        'password': os.environ.get('POSTGRESQL_PASSWORD', '2CPPIBH2nF5gyu2A')
     }
 
 def get_db_connection():
